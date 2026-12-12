@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>العقيدات والسلائل وأورام الأحبال الصوتية</title>
+<meta name="claude:search" content="Arabic mobile-friendly teaching page on vocal fold nodules, polyps and tumors, with a first section on vocal fold anatomy and physiology (location, layers, voice production diagram), endoscopy photos, a surgery video, voice recordings and an interactive comparison table. Looks like a purple card-based presentation with light and dark themes. Speech therapy (orthophony) case presentation.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Layout: single-column mobile presentation, purple cards, one page visible at a time */
+:root{
+  --p:#6b21a8; --pl:#9333ea; --ac:#f3e8ff; --bg:#faf8fc; --w:#ffffff;
+  --fg:#1f2937; --line:#e5e7eb; --sh:0 4px 15px rgba(107,33,168,.1);
+  --hd1:#6b21a8; --hd2:#9333ea; --on-hd:#ffffff;
+  --font:'Cairo',system-ui,'Segoe UI',Tahoma,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --p:#d2b0fa; --pl:#b57af0; --ac:#33244a; --bg:#151219; --w:#211c2a;
+    --fg:#ece8f2; --line:#3a3344; --sh:0 4px 15px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --p:#d2b0fa; --pl:#b57af0; --ac:#33244a; --bg:#151219; --w:#211c2a;
+  --fg:#ece8f2; --line:#3a3344; --sh:0 4px 15px rgba(0,0,0,.35);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:var(--font);-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--fg);line-height:1.6;padding-bottom:40px}
+header{background:linear-gradient(135deg,var(--hd1),var(--hd2));color:var(--on-hd);padding:20px 15px;text-align:center;border-radius:0 0 25px 25px;box-shadow:var(--sh);margin-bottom:20px}
+header h1{font-size:1.3rem;font-weight:800;margin-bottom:5px;text-wrap:balance}
+.en{font-family:system-ui,sans-serif;font-weight:600;color:var(--p);background:var(--ac);padding:2px 8px;border-radius:6px;font-size:.85em;display:inline-block;direction:ltr}
+header .en{background:rgba(255,255,255,.2);color:#fff}
+.container{max-width:600px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.page{display:none;animation:fade .3s ease}
+.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.page{animation:none}}
+.card{background:var(--w);border-radius:18px;padding:20px;margin-bottom:15px;box-shadow:var(--sh);display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;border-right:6px solid var(--p)}
+.card h2{font-size:1.15rem;color:var(--p);margin-bottom:4px}
+.arrow{background:var(--ac);color:var(--p);width:38px;height:38px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold}
+.comp-btn{background:linear-gradient(135deg,var(--hd1),var(--hd2));border:none;margin-top:25px}
+.comp-btn h2{color:#fff}
+.comp-btn .en{background:rgba(255,255,255,.2);color:#fff}
+.comp-btn .arrow{background:#fff;color:#6b21a8}
+.back{background:var(--w);color:var(--p);border:2px solid var(--p);padding:8px 16px;border-radius:12px;font-weight:700;font-size:.9rem;cursor:pointer;margin-bottom:15px;display:inline-block}
+.card:focus-visible,.back:focus-visible,.f-btn:focus-visible{outline:3px solid var(--pl);outline-offset:2px}
+.box{background:var(--w);border-radius:18px;padding:15px;margin-bottom:20px;box-shadow:var(--sh)}
+.box img{width:100%;height:auto;border-radius:12px;display:block}
+.box img.small{max-width:320px;margin:0 auto}
+.title{font-size:1.05rem;font-weight:700;color:var(--p);margin-top:10px;text-align:center}
+.sec-title{font-size:1.1rem;font-weight:800;color:var(--p);margin-bottom:12px;text-align:center}
+.aud{background:var(--ac);border-radius:14px;padding:12px;margin-top:12px;border-right:4px solid var(--p)}
+.aud-lbl{font-size:.9rem;font-weight:700;color:var(--p);margin-bottom:6px}
+audio{width:100%;height:38px}
+video{width:100%;border-radius:12px;background:#000;display:block;max-height:400px}
+.f-btns{display:flex;gap:8px;margin-bottom:15px;flex-wrap:wrap;justify-content:center}
+.f-btn{background:var(--w);border:1px solid var(--p);color:var(--p);padding:6px 12px;border-radius:20px;font-size:.85rem;font-weight:600;cursor:pointer}
+.f-btn.active{background:var(--p);color:var(--bg)}
+.t-wrap{overflow-x:auto;background:var(--w);border-radius:15px;box-shadow:var(--sh)}
+table{width:100%;border-collapse:collapse;min-width:450px}
+th,td{padding:12px 10px;text-align:right;border-bottom:1px solid var(--line);font-size:.9rem}
+th{background:var(--hd1);color:#fff}
+.info details{border-top:1px solid var(--line)}
+.info summary{cursor:pointer;font-weight:700;color:var(--p);padding:11px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.info summary::-webkit-details-marker{display:none}
+.info summary::after{content:"+";font-weight:800;font-size:1.2rem}
+.info details[open] summary::after{content:"−"}
+.info summary:focus-visible{outline:3px solid var(--pl);outline-offset:2px}
+.info .d{padding:0 0 12px;font-size:.95rem}
+.info .d ul{padding-right:1.3em;margin-top:4px}
+.info .d li{margin-bottom:4px}
+.note{font-size:.8rem;text-align:center;opacity:.75;margin-top:10px}
+.yt{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.yt .play{flex:none;width:46px;height:46px;border-radius:50%;background:#c4302b;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.yt b{display:block;color:var(--p);font-size:1rem}
+.yt small{opacity:.8}
+.yt:focus-visible{outline:3px solid var(--pl);outline-offset:4px;border-radius:12px}
+.uni{font-size:.85rem;opacity:.92;margin-top:6px}
+.src{font-size:.75rem;opacity:.7;text-align:center;margin-top:4px}
+.flow .down{text-align:center;color:var(--p);font-weight:800;line-height:1.4}
+.step{display:flex;gap:12px;align-items:flex-start;background:var(--ac);border-radius:14px;padding:10px 12px;border-right:4px solid var(--p);font-size:.95rem}
+.step .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--p);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+.step b{display:block;color:var(--p)}
+</style>
+
+</head>
+<body>
+<div id="app" dir="rtl" lang="ar"></div>
+<script>
+function info(h,en,rows){
+  return '<div class="box info"><div class="sec-title">'+h+' <span class="en">'+en+'</span></div>'+
+    rows.map(function(r,i){return '<details'+(i===0?' open':'')+'><summary>'+r[0]+'</summary><div class="d">'+r[1]+'</div></details>'}).join('')+'</div>';
+}
+
+const INFO_NODULES = info('معلومات عن العقيدات الصوتية','Nodules',[
+  ['التعريف','آفات حميدة وثنائية الجانب، تظهر عادة متناظرة على حافة الطيات الصوتية عند التقاء الثلث الأمامي بالثلث المتوسط من الجزء الغشائي، وهي نقطة أقصى احتكاك أثناء التصويت. تنتج عن سماكة موضعية في الغشاء المخاطي بسبب الإجهاد الصوتي المزمن.'],
+  ['من يصاب بها؟','<ul><li>أصحاب المهن الصوتية: المعلمون، المغنون، الباعة، المنادون.</li><li>الأطفال، خاصة الذكور في سن المدرسة بسبب الصراخ، وقد تتراجع عند كثير منهم مع البلوغ.</li><li>النساء البالغات أكثر من الرجال.</li></ul>'],
+  ['الأسباب وعوامل الخطر','<ul><li>الإفراط في استعمال الصوت أو الصراخ.</li><li>الكلام بشدة عالية أو وسط الضجيج.</li><li>تقنية صوتية خاطئة وتوتر عضلي في الرقبة والحنجرة.</li><li>الارتجاع المعدي المريئي وجفاف الحنجرة.</li><li>التدخين والتهابات الجهاز التنفسي المتكررة.</li></ul>'],
+  ['الأعراض','<ul><li>بحة صوتية، متقطعة في البداية ثم مستمرة.</li><li>تعب صوتي سريع.</li><li>صوت متنفس (Breathy).</li><li>صعوبة في الأصوات الحادة وتقلص المدى الصوتي.</li><li>إحساس بالجهد أو الثقل في الحلق.</li></ul>'],
+  ['التشخيص','<ul><li>تنظير الحنجرة (مرن أو صلب).</li><li>التنظير الوامض (Stroboscopy) لتقييم اهتزاز الطيات الصوتية. من علاماته المميزة انغلاق المزمار على شكل ساعة رملية (Hourglass).</li><li>التقييم الأرطوفوني: زمن التصويت الأقصى (MPT)، نسبة s/z، مقياس GRBAS، استبيان VHI، والتحليل الصوتي.</li></ul>'],
+  ['العلاج','<ul><li>الخيار الأول هو التأهيل الأرطوفوني.</li><li>النظافة الصوتية: ترطيب، تجنب الصراخ والتنحنح، راحة صوتية نسبية.</li><li>تمارين الاسترخاء والتنفس البطني الحجابي، وتمارين الصوت شبه المسدود (SOVT).</li><li>علاج الارتجاع المعدي المريئي إن وجد.</li><li>الجراحة نادرة، ولا تُلجأ إليها إلا بعد فشل التأهيل المنتظم لعدة أشهر لدى البالغين، ويتبعها تأهيل لتفادي النكس.</li></ul>'],
+  ['الفرق بينها وبين السليلة','العقيدات ثنائية ومتناظرة وناتجة عن إجهاد مزمن، أما السليلة فغالبا أحادية الجانب وتنتج عن رضح صوتي حاد أو تدخين، وقد تكون هلامية أو وعائية. (انظر جدول المقارنة)']
+]);
+
+const INFO_BENIGN = info('معلومات عن الأورام الحميدة','Benign Tumors',[
+  ['نظرة عامة','آفات غير سرطانية تنمو على الطيات الصوتية، وأشهرها الورم الحليمي. تسبب بحة وقد تسبب ضيقا تنفسيا حسب الحجم والموضع. تأكيد طبيعتها الحميدة يكون بالخزعة والفحص النسيجي.'],
+  ['الورم الحليمي (Papilloma)','<ul><li>سببه فيروس الورم الحليمي البشري HPV، خاصة النمطين 6 و11.</li><li>يظهر على شكل نتوءات وردية بيضاء متعددة تشبه القرنبيط.</li><li>شكل الطفولة: تنتقل العدوى غالبا أثناء الولادة من أم حاملة للفيروس، وهو أشد وأكثر تكرارا.</li><li>شكل البالغين: أخف عادة.</li><li>يميل للعودة بعد الاستئصال، وتحوله إلى سرطان نادر.</li></ul>'],
+  ['آفات حميدة أخرى','<ul><li>الكيس الصوتي (Cyst).</li><li>الورم الحبيبي (Granuloma): مرتبط بالارتجاع أو التنبيب أو الإجهاد الصوتي.</li><li>الورم الوعائي (Hemangioma) والورم الليفي (Fibroma).</li><li>ملاحظة: البقع البيضاء (Leukoplakia) قد تكون سابقة للسرطان وتستوجب خزعة.</li></ul>'],
+  ['الأعراض','<ul><li>بحة تتطور تدريجيا وتستمر.</li><li>عند الأطفال: صرير تنفسي (Stridor)، صعوبة في التنفس، سعال مزمن، وضعف في البكاء.</li><li>عند الكتل الكبيرة: ضيق تنفسي وصعوبة في البلع.</li></ul>'],
+  ['التشخيص','<ul><li>تنظير الحنجرة والتنظير الوامض.</li><li>خزعة أثناء الجراحة أو تحت التخدير للتأكد من النوع واستبعاد الخبيث.</li></ul>'],
+  ['العلاج','<ul><li>الجراحة بالمجهر (Microlaryngoscopy) بالليزر CO2 أو بأدوات دقيقة (Microdebrider).</li><li>قد تتكرر الجراحة في الورم الحليمي بسبب عودته.</li><li>علاجات مساعدة في الحالات المتكررة حسب قرار الطبيب.</li><li>متابعة دورية بالتنظير.</li><li>يُبحث دور لقاح HPV في الوقاية.</li></ul>'],
+  ['دور الأرطوفوني','<ul><li>تقييم صوتي قبل الجراحة وبعدها.</li><li>راحة صوتية في الفترة التي يحددها الجراح بعد العملية.</li><li>إعادة بناء الصوت بتمارين تدريجية ونظافة صوتية.</li></ul>']
+]);
+
+const INFO_POLYP = info('معلومات عن السليلة الصوتية','Polyp',[
+  ['التعريف','آفة حميدة، غالبا أحادية الجانب، تنمو على الحافة الحرة للطية الصوتية. قد تكون هلامية (Gelatinous)، أو وعائية نزفية (Hemorrhagic)، أو ليفية. وقد تكون ذات سويقة (Pedunculated) أو قاعدة عريضة (Sessile).'],
+  ['من يصاب بها؟','<ul><li>البالغون أكثر من الأطفال.</li><li>المدخنون وأصحاب الاستعمال الصوتي المكثف.</li></ul>'],
+  ['الأسباب وعوامل الخطر','<ul><li>رضح صوتي حاد: صراخ مفاجئ، تشجيع في ملعب، غناء عالٍ.</li><li>التدخين.</li><li>الارتجاع المعدي المريئي.</li><li>التهيج المزمن بالغبار أو المواد الكيميائية.</li><li>التهابات الجهاز التنفسي.</li></ul>'],
+  ['الأعراض','<ul><li>بحة صوتية تكون غالبا ثابتة.</li><li>صوت خشن أو مزدوج النبرة (Diplophonia).</li><li>تعب صوتي وصعوبة في الاستمرار في الكلام.</li><li>إحساس بجسم غريب في الحلق وتنحنح متكرر.</li><li>تختلف شدة الأعراض حسب حجم السليلة ومكانها.</li></ul>'],
+  ['التشخيص','<ul><li>تنظير الحنجرة.</li><li>التنظير الوامض (Stroboscopy): يظهر اهتزازا غير متناظر وتغيرا في الموجة المخاطية.</li><li>التقييم الأرطوفوني قبل العلاج.</li><li>الفحص النسيجي للسليلة بعد استئصالها للتأكد من طبيعتها.</li></ul>'],
+  ['العلاج','<ul><li>تأهيل أرطوفوني: قد يكفي في السلائل الصغيرة أو النزفية الحديثة.</li><li>الاستئصال الجراحي بالمجهر (Microsurgery) مع الحفاظ على الطبقات العميقة للطية الصوتية.</li><li>راحة صوتية بعد الجراحة لمدة يحددها الجراح، ثم تأهيل تدريجي للصوت.</li><li>التوقف عن التدخين وعلاج الارتجاع.</li><li>قارن بين العينتين الصوتيتين (قبل وبعد الاستئصال) في الأسفل.</li></ul>']
+]);
+
+const INFO_MALIGNANT = info('معلومات عن الأورام الخبيثة','Malignant Tumors',[
+  ['التعريف','أغلب سرطانات الحنجرة هي سرطان الخلايا الحرشفية (Squamous Cell Carcinoma)، وأكثرها يظهر على مستوى الطيات الصوتية (Glottic). وهو أخطر الآفات في هذا العرض ويستوجب تشخيصا وعلاجا مبكرين.'],
+  ['عوامل الخطر','<ul><li>التدخين: العامل الأهم.</li><li>الكحول، ويضاعف خطر التدخين عند اجتماعهما.</li><li>الارتجاع المعدي المريئي المزمن.</li><li>بعض أنماط فيروس HPV.</li><li>التعرض المهني لمواد مثل الأسبستوس والمواد الكيميائية.</li><li>العمر فوق 50 سنة، والذكور أكثر إصابة.</li><li>آفات سابقة للسرطان مثل الحثل (Dysplasia) والبقع البيضاء.</li></ul>'],
+  ['الأعراض والعلامات المنذرة','<ul><li>بحة مستمرة أكثر من ثلاثة أسابيع: علامة إنذار تستوجب فحص الحنجرة.</li><li>ألم أو صعوبة في البلع.</li><li>ألم منعكس في الأذن.</li><li>سعال دموي أو ضيق تنفس وصرير في الحالات المتقدمة.</li><li>كتلة في العنق (عقد لمفاوية) ونقص في الوزن.</li></ul>'],
+  ['التشخيص','<ul><li>تنظير الحنجرة والتنظير الوامض: علامات الشك هي فقدان الموجة المخاطية، سطح غير منتظم أو متقرح، وتصلب أو عدم حركة الطية الصوتية.</li><li>الخزعة والفحص النسيجي: التأكيد النهائي.</li><li>التصوير (CT أو MRI أو PET) لتحديد الامتداد وتصنيف المرحلة (TNM).</li></ul>'],
+  ['العلاج','<ul><li>يقرر فريق متعدد التخصصات العلاج حسب مرحلة الورم.</li><li>المراحل المبكرة: الجراحة بالليزر أو العلاج الإشعاعي، مع نسب شفاء عالية.</li><li>المراحل المتقدمة: جراحة (استئصال جزئي أو كلي للحنجرة) مع علاج إشعاعي، وأحيانا علاج كيميائي.</li></ul>'],
+  ['دور الأرطوفوني','<ul><li>تقييم صوتي وبلعي قبل العلاج وبعده.</li><li>تأهيل الصوت بعد الجراحة الجزئية أو الإشعاع.</li><li>بعد الاستئصال الكلي للحنجرة: تعلم الصوت المريئي، أو الصمام الصوتي (Voice Prosthesis)، أو الحنجرة الاصطناعية (Electrolarynx).</li><li>تأهيل البلع ومرافقة المريض نفسيا.</li></ul>'],
+  ['الوقاية','التوقف عن التدخين والحد من الكحول، وفحص الحنجرة عند أي بحة تدوم أكثر من ثلاثة أسابيع.']
+]);
+
+const INFO_LOC = info('معلومات عن التموقع','Location',[
+  ['موقع الحنجرة', `الحنجرة عضو أنبوبي يقع في مقدمة العنق، بين قاعدة اللسان (فوقها) والرغامى (تحتها)، أمام البلعوم، ويقابل تقريبا الفقرات العنقية من C3 إلى C6 عند الراشد.`],
+  ['موقع الأحبال الصوتية', `حبلان صوتيان (أيمن وأيسر) داخل الحنجرة، يمتدان أفقيا من الزاوية الداخلية للغضروف الدرقي في الأمام إلى الغضروفين الطرجهاليين في الخلف. الفراغ بينهما هو المزمار (Glottis). طول الحبل عند الراشد حوالي 17 إلى 25 مم عند الرجل و12 إلى 17 مم عند المرأة.`],
+  ['مستويات الحنجرة', `<ul><li>فوق المزمار (Supraglottic): لسان المزمار والطيات الكاذبة (الدهليزية).</li><li>المزمار (Glottic): الأحبال الصوتية الحقيقية.</li><li>تحت المزمار (Subglottic): من أسفل الأحبال إلى الغضروف الحلقي.</li></ul>`],
+  ['علاقة الموقع بموضوعنا', `الحافة الحرة للحبل الصوتي هي منطقة الاهتزاز والاحتكاك الأكبر، ولهذا تظهر عليها العقيدات والسلائل. أما الأورام فتنمو على مستوى المزمار أو فوقه أو تحته حسب نوعها.`]
+]);
+
+const INFO_ANAT = info('معلومات عن الأساس التشريحي','Anatomy',[
+  ['الهيكل الغضروفي', `<ul><li>الغضروف الدرقي: الأكبر، وتبرز زاويته في العنق.</li><li>الغضروف الحلقي: حلقة كاملة تحت الدرقي.</li><li>الغضروفان الطرجهاليان: تتصل بهما الأحبال من الخلف وتتحرك بهما.</li><li>لسان المزمار (Epiglottis): غضروف مرن يغلق مدخل الحنجرة أثناء البلع.</li><li>العظم اللامي: يعلق الحنجرة من الأعلى.</li></ul>`],
+  ['العضلات', `<ul><li>العضلة الدرقية الطرجهالية (العضلة الصوتية): تشكل جسم الحبل الصوتي.</li><li>العضلة الحلقية الطرجهالية الخلفية: الوحيدة التي تفتح المزمار.</li><li>العضلة الحلقية الطرجهالية الجانبية والعضلة بين الطرجهالية: تقرب الحبلين وتغلق المزمار.</li><li>العضلة الحلقية الدرقية: تشد الحبل وتطيله فيرتفع الصوت.</li></ul>`],
+  ['طبقات الحبل الصوتي', `<ul><li>الظهارة (Epithelium): طبقة رقيقة تحمي الحبل.</li><li>الصفيحة الخاصة (Lamina propria) بثلاث طبقات: سطحية (مساحة رينكه، رخوة ومرنة وتسمح بالاهتزاز)، ومتوسطة، وعميقة. المتوسطة والعميقة تشكلان الرباط الصوتي.</li><li>العضلة الصوتية في العمق.</li><li>حسب نموذج هيرانو: الغطاء (Cover) = الظهارة + الطبقة السطحية، الانتقال (Transition) = الطبقتان المتوسطة والعميقة، الجسم (Body) = العضلة.</li><li>تتكون العقيدات والسلائل عادة على مستوى الغطاء.</li></ul>`],
+  ['الأعصاب', `العصب الحنجري الراجع يحرك كل العضلات الداخلية للحنجرة ما عدا العضلة الحلقية الدرقية، فيحركها الفرع الخارجي للعصب الحنجري العلوي. وكلاهما من العصب المبهم (X).`]
+]);
+
+const INFO_PHYS = info('معلومات عن الأساس الفيزيولوجي','Physiology',[
+  ['وظائف الحنجرة', `<ul><li>حماية المجاري التنفسية أثناء البلع.</li><li>التنفس: يفتح المزمار أثناء الشهيق والزفير.</li><li>تثبيت الصدر عند بذل الجهد.</li><li>التصويت: وهو الوظيفة الأرطوفونية الأهم.</li></ul>`],
+  ['النظرية العضلية المرنة الهوائية', `عند التصويت يقرب الحبلان من بعضهما فيتراكم ضغط الهواء تحت المزمار. حين يتجاوز الضغط مقاومة الحبلين ينفتحان ويمر الهواء، فينخفض الضغط بينهما (تأثير برنولي) وتعيدهما مرونة النسيج إلى الإغلاق. تتكرر الدورة مئات المرات في الثانية فينتج الاهتزاز الصوتي.`],
+  ['الموجة المخاطية', `أثناء الاهتزاز تنتقل موجة على سطح الحبل من الأسفل إلى الأعلى بفضل مرونة الطبقة السطحية. غياب هذه الموجة أو نقصها علامة على تصلب أو آفة في الغطاء، ويُرى بالتنظير الوامض.`],
+  ['التحكم في الصوت', `<ul><li>التردد (الدرجة): يرتفع بزيادة شد الحبل ونقص كتلته. المتوسط حوالي 100 إلى 150 هرتز عند الرجل و200 إلى 250 عند المرأة، وأعلى عند الطفل.</li><li>الشدة: ترتبط أساسا بضغط الهواء تحت المزمار.</li><li>الجرس: يتشكل بالرنين في البلعوم والفم والأنف.</li></ul>`],
+  ['علاقة ذلك بالآفات', `أي سماكة أو كتلة على الغطاء تزيد كتلة الحبل وتعطل إغلاقه واهتزازه المنتظم، فتظهر البحة وتتغير الدرجة وتقل المدة الصوتية.`]
+]);
+
+const STEPS = [
+  ['الرئتان', 'هواء الزفير هو مصدر الطاقة.'],
+  ['ضغط تحت المزمار', 'يتراكم الهواء خلف الحبلين المغلقين.'],
+  ['اقتراب الحبلين', 'تقرب العضلات الداخلية للحنجرة الحبلين من بعضهما.'],
+  ['اهتزاز الأحبال', 'ينفتح الحبلان وينغلقان بتأثير الضغط والمرونة، وتنشأ الموجة المخاطية.'],
+  ['النغمة الحنجرية', 'ينتج عن الاهتزاز نغمة أساسية خام.'],
+  ['الرنين والنطق', 'البلعوم والفم والأنف تلون النغمة، واللسان والشفتان تشكلان الحروف.']
+];
+const FLOW = '<div class="box"><div class="sec-title">مخطط إنتاج الصوت <span class="en">Voice Production</span></div><div class="flow">' +
+  STEPS.map(function(s,i){return '<div class="step"><span class="n">'+(i+1)+'</span><div><b>'+s[0]+'</b>'+s[1]+'</div></div>'}).join('<div class="down" aria-hidden="true">↓</div>') +
+  '</div></div>';
+
+document.documentElement.setAttribute('dir','rtl');
+document.documentElement.setAttribute('lang','ar');
+const app = document.getElementById('app');
+app.innerHTML = [
+  '<header><h1>العقيدات والسلائل وأورام الأحبال الصوتية</h1><p><span class="en">Vocal Fold Nodules, Polyps & Tumors</span></p><p class="uni">جامعة عبد الحميد مهري - قسنطينة 2</p><p class="uni">السنة الثانية ليسانس - أرطوفونيا</p></header>',
+  '<div class="container">',
+
+  '<div id="home" class="page active">',
+    '<div class="card" tabindex="0" role="button" onclick="go(\'anat\')"><div><h2>1. التموقع والأساس التشريحي والفيزيولوجي للأحبال الصوتية</h2><span class="en">Anatomy & Physiology of the Vocal Folds</span></div><div class="arrow">←</div></div>',
+    '<div class="card" tabindex="0" role="button" onclick="go(\'nod-pol\')"><div><h2>2. العقيدات والسلائل الصوتية</h2><span class="en">Vocal Fold Nodules & Polyps</span></div><div class="arrow">←</div></div>',
+    '<div class="card" tabindex="0" role="button" onclick="go(\'tumors\')"><div><h2>3. أورام الأحبال الصوتية</h2><span class="en">Vocal Fold Tumors</span></div><div class="arrow">←</div></div>',
+    '<div class="card comp-btn" tabindex="0" role="button" onclick="go(\'comp\')"><div><h2>جدول المقارنة التفاعلي</h2><span class="en">Interactive Comparison</span></div><div class="arrow">📊</div></div>',
+  '</div>',
+
+  '<div id="anat" class="page">',
+    '<button class="back" onclick="go(\'home\')">→ الرجوع للقائمة الرئيسية</button>',
+    '<h2 class="sec-title">التموقع <span class="en">Location</span></h2>',
+    '<div class="box"><img src="media/anat_location.jpg" alt="مقطع سهمي للجهاز الصوتي" loading="lazy"><div class="title">موقع الحنجرة والأحبال الصوتية في الجهاز الصوتي <span class="en">Vocal Tract</span></div></div>',
+    INFO_LOC,
+    '<h2 class="sec-title">الأساس التشريحي <span class="en">Anatomy</span></h2>',
+    '<div class="box"><img src="media/anat_superior.jpg" alt="منظر علوي للأحبال الصوتية في وضعية التنفس والتصويت" loading="lazy"><div class="title">منظر علوي: وضعية التنفس ووضعية التصويت <span class="en">Superior View</span></div><p class="src">المصدر: Studio Hromi (hromibiomedical.com)</p></div>',
+    '<div class="box"><img src="media/anat_layers.jpg" alt="مقطع عرضي في الحبل الصوتي" loading="lazy"><div class="title">مقطع عرضي في الحبل الصوتي <span class="en">Vocal Fold Layers</span></div></div>',
+    INFO_ANAT,
+    '<h2 class="sec-title">الأساس الفيزيولوجي <span class="en">Physiology</span></h2>',
+    FLOW,
+    INFO_PHYS,
+  '</div>',
+
+  '<div id="nod-pol" class="page">',
+    '<button class="back" onclick="go(\'home\')">→ الرجوع للقائمة الرئيسية</button>',
+    '<div class="box"><img src="media/healthy.jpg" alt="الحبال الصوتية السليمة" loading="lazy"><div class="title">الحبال الصوتية السليمة (المرجع الطبيعي) <span class="en">Healthy Vocal Folds</span></div></div>',
+    '<div class="box"><img src="media/polyp.jpg" alt="السليلة الصوتية" loading="lazy"><div class="title">السليلة الصوتية <span class="en">Vocal Fold Polyp</span></div></div>',
+    INFO_POLYP,
+    '<div class="box"><img src="media/nodules.jpg" alt="العقيدات الصوتية" loading="lazy"><div class="title">العقيدات الصوتية <span class="en">Vocal Fold Nodules</span></div></div>',
+    INFO_NODULES,
+    '<div class="box"><video controls playsinline preload="metadata" src="media/22nodules.mp4"></video><div class="title">فيديو تنظير: العقيدات الصوتية <span class="en">Nodules Endoscopy</span></div></div>',
+    '<div class="box"><div class="sec-title">العينات الصوتية للعقيدات <span class="en">Nodules Voice Samples</span></div><div class="aud"><div class="aud-lbl">🔊 قراءة نص <span class="en">Passage</span></div><audio controls preload="none" src="media/22passage.mp3"></audio></div><div class="aud"><div class="aud-lbl">🔊 تدرج شدة الصوت <span class="en">Swell</span></div><audio controls preload="none" src="media/22swell.mp3"></audio></div></div>',
+    '<div class="box"><video controls playsinline preload="metadata" src="media/polyp_surgery.mp4"></video><div class="title">فيديو توضيحي: استئصال السلائل الصوتية <span class="en">Polyp Surgery</span></div></div>',
+    '<div class="box">',
+      '<div class="sec-title">العينات الصوتية <span class="en">Voice Samples</span></div>',
+      '<div class="aud"><div class="aud-lbl">🔊 السلائل قبل الاستئصال <span class="en">Pre-Operative</span></div><audio controls preload="none" src="media/ao1-41020606.mp3"></audio></div>',
+      '<div class="aud"><div class="aud-lbl">🔊 السلائل بعد الاستئصال <span class="en">Post-Operative</span></div><audio controls preload="none" src="media/ao2-41020809.mp3"></audio></div>',
+    '</div>',
+  '</div>',
+
+  '<div id="tumors" class="page">',
+    '<button class="back" onclick="go(\'home\')">→ الرجوع للقائمة الرئيسية</button>',
+    '<h2 class="sec-title">اختر نوع الورم <span class="en">Tumor Type</span></h2>',
+    '<div class="card" tabindex="0" role="button" onclick="go(\'benign\')"><div><h2>أ. الأورام الحميدة (الورم الحليمي)</h2><span class="en">Benign Tumors / Papilloma</span></div><div class="arrow">←</div></div>',
+    '<div class="card" tabindex="0" role="button" onclick="go(\'malignant\')"><div><h2>ب. الأورام الخبيثة (السرطان)</h2><span class="en">Malignant Tumors</span></div><div class="arrow">←</div></div>',
+  '</div>',
+
+  '<div id="benign" class="page">',
+    '<button class="back" onclick="go(\'tumors\')">→ الرجوع لأقسام الأورام</button>',
+    '<div class="box"><img src="media/tumor_benign.jpg" alt="ورم حليمي في الأحبال الصوتية" loading="lazy"><div class="title">ورم حميد في الأحبال الصوتية <span class="en">Benign Vocal Fold Tumor</span></div></div>',
+    INFO_BENIGN,
+    '<div class="box"><img class="small" src="media/papilloma.jpg" alt="ورم حليمي في الأحبال الصوتية" loading="lazy"><div class="title">ورم حليمي (صورة 2) <span class="en">Papilloma</span></div></div>',
+    '<div class="box"><video controls playsinline preload="metadata" src="media/papilloma.mp4"></video><div class="title">فيديو تنظير: الورم الحليمي <span class="en">Papilloma Endoscopy</span></div></div>',
+    '<div class="box"><div class="sec-title">عينة صوتية للورم الحميد <span class="en">Voice Sample</span></div><div class="aud"><div class="aud-lbl">🔊 قراءة نص <span class="en">Passage</span></div><audio controls preload="none" src="media/papilloma_passage.mp3"></audio></div></div>',
+    '<div class="box"><a class="yt" href="https://youtu.be/q1zGhuuL5OU" target="_blank" rel="noopener"><span class="play">▶</span><span><b>طفل مصاب بالورم الحليمي: النطق قبل وبعد الاستئصال</b><small>شاهد على يوتيوب (تنفتح في تبويب جديد)</small></span></a></div>',
+  '</div>',
+
+  '<div id="malignant" class="page">',
+    '<button class="back" onclick="go(\'tumors\')">→ الرجوع لأقسام الأورام</button>',
+    '<div class="box"><img src="media/tumor_malignant.jpg" alt="ورم خبيث في الأحبال الصوتية" loading="lazy"><div class="title">ورم خبيث في الأحبال الصوتية (صورة 1) <span class="en">Malignant Tumor</span></div></div>',
+    '<div class="box"><img class="small" src="media/cancer2.jpg" alt="تطور الورم الخبيث" loading="lazy"><div class="title">تطور الورم الخبيث (صورة 2) <span class="en">Tumor Progression</span></div></div>',
+    INFO_MALIGNANT,
+    '<div class="box"><div class="sec-title">عينة صوتية للورم الخبيث <span class="en">Voice Sample</span></div><div class="aud"><div class="aud-lbl">🔊 تسجيل صوتي للحالة <span class="en">Dysphonia Sample</span></div><audio controls preload="none" src="media/4passage.mp3"></audio></div></div>',
+    '<div class="box"><video controls playsinline preload="metadata" src="media/4cancer.mp4"></video><div class="title">فيديو توضيحي مكمل للحالة <span class="en">Clinical Video</span></div></div>',
+  '</div>',
+
+  '<div id="comp" class="page">',
+    '<button class="back" onclick="go(\'home\')">→ الرجوع للقائمة الرئيسية</button>',
+    '<h2 class="sec-title">مقارنة بين الإصابات <span class="en">Comparison</span></h2>',
+    '<div class="f-btns">',
+      '<button class="f-btn active" onclick="flt(\'all\',this)">الكل</button>',
+      '<button class="f-btn" onclick="flt(\'nod\',this)">العقيدات</button>',
+      '<button class="f-btn" onclick="flt(\'pol\',this)">السلائل</button>',
+      '<button class="f-btn" onclick="flt(\'tum\',this)">الأورام</button>',
+    '</div>',
+    '<div class="t-wrap"><table>',
+      '<thead><tr><th>وجه المقارنة</th><th class="c-nod">العقيدات<br><small>Nodules</small></th><th class="c-pol">السلائل<br><small>Polyps</small></th><th class="c-tum">الأورام<br><small>Tumors</small></th></tr></thead>',
+      '<tbody>',
+        '<tr><td><strong>التوضع</strong></td><td class="c-nod">ثنائية ومتناظرة<br><small>(Bilateral)</small></td><td class="c-pol">أحادية الجانب<br><small>(Unilateral)</small></td><td class="c-tum">أحادية أو متعددة</td></tr>',
+        '<tr><td><strong>السبب</strong></td><td class="c-nod">إجهاد صوتي مزمن</td><td class="c-pol">رضح صوتي حاد أو تدخين</td><td class="c-tum">فيروسي (HPV) أو تدخين وكحول</td></tr>',
+        '<tr><td><strong>المظهر</strong></td><td class="c-nod">نتوءات صغيرة صلبة</td><td class="c-pol">كتلة هلامية أو وعائية</td><td class="c-tum">محدد (حميد) / متقرح (خبيث)</td></tr>',
+        '<tr><td><strong>العلاج</strong></td><td class="c-nod">تأهيل أرطوفوني<br><small>(Voice Therapy)</small></td><td class="c-pol">استئصال جراحي + تأهيل</td><td class="c-tum">جراحة / ليزر / إشعاع</td></tr>',
+        '<tr><td><strong>الطبيعة</strong></td><td class="c-nod">حميدة (تفاعلية)</td><td class="c-pol">حميدة</td><td class="c-tum">حميد (الحليمي) أو خبيث (السرطان)</td></tr>',
+        '<tr><td><strong>الموضع الدقيق</strong></td><td class="c-nod">الثلث الأمامي والمتوسط من الحافة الحرة (نقطة أقصى احتكاك)</td><td class="c-pol">الحافة الحرة للطية، غالبا الثلث الأمامي أو المتوسط</td><td class="c-tum">الحليمي: مواضع متعددة في الحنجرة. الخبيث: غالبا على مستوى الطيات (Glottic)</td></tr>',
+        '<tr><td><strong>الفئة الشائعة</strong></td><td class="c-nod">مهنيو الصوت، الأطفال، النساء</td><td class="c-pol">البالغون، المدخنون</td><td class="c-tum">الحليمي: أطفال وبالغون. الخبيث: فوق 50 سنة غالبا</td></tr>',
+        '<tr><td><strong>الأعراض</strong></td><td class="c-nod">بحة، تعب صوتي، صوت متنفس</td><td class="c-pol">بحة ثابتة، صوت مزدوج النبرة</td><td class="c-tum">الحليمي: بحة تدريجية وضيق تنفس. الخبيث: بحة فوق 3 أسابيع وألم بلع</td></tr>',
+        '<tr><td><strong>التنظير الوامض</strong></td><td class="c-nod">انغلاق المزمار على شكل ساعة رملية</td><td class="c-pol">اهتزاز غير متناظر</td><td class="c-tum">فقدان الموجة المخاطية في الخبيث</td></tr>',
+        '<tr><td><strong>الجراحة</strong></td><td class="c-nod">نادرة (عند فشل التأهيل)</td><td class="c-pol">غالبا مطلوبة</td><td class="c-tum">جراحة أو إشعاع حسب النوع</td></tr>',
+        '<tr><td><strong>النكس</strong></td><td class="c-nod">ممكن إذا استمر الإجهاد</td><td class="c-pol">نادر</td><td class="c-tum">الحليمي يتكرر كثيرا</td></tr>',
+        '<tr><td><strong>المآل</strong></td><td class="c-nod">ممتاز مع التأهيل</td><td class="c-pol">جيد بعد الاستئصال والتأهيل</td><td class="c-tum">حسب النوع والمرحلة، والتشخيص المبكر أفضل</td></tr>',
+      '</tbody>',
+    '</table></div>',
+  '</div>',
+
+  '<p class="note">المحتوى للعرض الأكاديمي والتعليم، ولا يغني عن استشارة الطبيب المختص.</p>',
+  '</div>'
+].join('');
+
+function go(id){
+  document.querySelectorAll('audio,video').forEach(function(m){m.pause()});
+  document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active')});
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+
+function flt(c,btn){
+  document.querySelectorAll('.f-btn').forEach(function(b){b.classList.remove('active')});
+  btn.classList.add('active');
+  ['nod','pol','tum'].forEach(function(k){
+    document.querySelectorAll('.c-'+k).forEach(function(e){e.style.display=(c==='all'||c===k)?'':'none'});
+  });
+}
+
+document.addEventListener('keydown',function(e){
+  if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('card')){e.preventDefault();e.target.click();}
+});
+</script>
+
+</body>
+</html>
